@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oben oder unten? - Die Ebenen der Politik</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏛️ Oben oder unten?</h1>
+            <h2>Die Ebenen der Politik</h2>
+            <p class="subtitle">Arbeitsblatt 08 - Interaktive Version</p>
+        </header>
+
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+
+        <!-- Aufgabe 1: Symbole zuordnen -->
+        <section class="task" id="task1">
+            <h3>📌 Aufgabe 1: Ordne die Symbole den Ebenen zu!</h3>
+            <p class="task-description">Ziehe die Nummern in die richtigen Felder oder klicke zum Zuordnen.</p>
+            
+            <div class="task1-container">
+                <div class="levels-area">
+                    <div class="level" data-level="international">
+                        <h4>🌍 Internationale Ebene (Welt)</h4>
+                        <div class="dropzone" data-level="international">
+                            <span class="placeholder">A, B, C, D</span>
+                        </div>
+                    </div>
+
+                    <div class="level" data-level="european">
+                        <h4>🇪🇺 Europäische Ebene (EU und andere)</h4>
+                        <div class="dropzone" data-level="european">
+                            <span class="placeholder">E, F, G, H</span>
+                        </div>
+                    </div>
+
+                    <div class="level" data-level="national">
+                        <h4>🇩🇪 Nationale Ebene (Bund)</h4>
+                        <div class="dropzone" data-level="national">
+                            <span class="placeholder">I, J, K, L</span>
+                        </div>
+                    </div>
+
+                    <div class="level" data-level="state">
+                        <h4>📍 Landesebene (Land)</h4>
+                        <div class="dropzone" data-level="state">
+                            <span class="placeholder">M, N, O, P</span>
+                        </div>
+                    </div>
+
+                    <div class="level" data-level="municipal">
+                        <h4>🏢 Kommunale Ebene (Städte und Gemeinden)</h4>
+                        <div class="dropzone" data-level="municipal">
+                            <span class="placeholder">Q, R, S, T</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="symbols-area">
+                    <h4>🎯 Verfügbare Symbole:</h4>
+                    <div class="symbols-grid" id="symbolsGrid">
+                        <!-- Wird mit JavaScript gefüllt -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-check" onclick="checkTask1()">✅ Überprüfen</button>
+                <button class="btn btn-reset" onclick="resetTask1()">🔄 Zurücksetzen</button>
+            </div>
+            <div id="feedback1" class="feedback"></div>
+        </section>
+
+        <!-- Aufgabe 2: Multiple Choice -->
+        <section class="task" id="task2">
+            <h3>📋 Aufgabe 2: Welche Ebene passt dazu?</h3>
+            <p class="task-description">Wähle die richtige politische Ebene für jeden Bereich aus.</p>
+            
+            <div class="mc-questions" id="mcQuestions">
+                <!-- Wird mit JavaScript gefüllt -->
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-check" onclick="checkTask2()">✅ Überprüfen</button>
+                <button class="btn btn-reset" onclick="resetTask2()">🔄 Zurücksetzen</button>
+            </div>
+            <div id="feedback2" class="feedback"></div>
+        </section>
+
+        <!-- Aufgabe 3: Vergleichsaufgabe -->
+        <section class="task" id="task3">
+            <h3>📊 Aufgabe 3: Euro-Ergebnisse Vergleich</h3>
+            <p class="task-description">Vergleiche Euro-Ergebnisse in deiner Klasse. Versucht herauszufinden, wer tatsächlich zuständig ist.</p>
+            
+            <div class="comparison-area">
+                <textarea id="task3Input" placeholder="Schreibe deine Beobachtungen und Erkenntnisse hier auf...&#10;&#10;Beispiel: Die Europäische Zentralbank ist verantwortlich für..."></textarea>
+            </div>
+
+            <div class="button-group">
+                <button class="btn btn-save" onclick="saveTask3()">💾 Speichern</button>
+                <button class="btn btn-reset" onclick="resetTask3()">🔄 Zurücksetzen</button>
+            </div>
+            <div id="feedback3" class="feedback"></div>
+        </section>
+
+        <footer>
+            <p>📚 Arbeitsblatt 08 - Interaktive Lernplattform</p>
+            <button class="btn btn-export" onclick="exportProgress()">📥 Fortschritt exportieren</button>
+            <button class="btn btn-reset-all" onclick="resetAll()">🔄 Alles zurücksetzen</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
